@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All-in-One Website</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #f4f7fb;
+      color: #222;
+    }
+
+    /* Navbar */
+    nav {
+      background: #111827;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav h2 {
+      color: #38bdf8;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    /* Hero */
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(135deg, #0f172a, #2563eb);
+      color: white;
+      padding: 30px;
+    }
+
+    .hero h1 {
+      font-size: 55px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #38bdf8;
+      color: #111827;
+      border: none;
+      border-radius: 8px;
+      text-decoration: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    /* Sections */
+    section {
+      padding: 70px 8%;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 35px;
+      font-size: 32px;
+    }
+
+    /* Cards */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 5px 20px rgba(0,0,0,.1);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #2563eb;
+    }
+
+    /* Forms */
+    .form {
+      max-width: 500px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 5px 20px rgba(0,0,0,.1);
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 13px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 7px;
+    }
+
+    textarea {
+      height: 120px;
+      resize: none;
+    }
+
+    /* Calculator */
+    .calculator {
+      max-width: 350px;
+      margin: auto;
+      background: #111827;
+      padding: 20px;
+      border-radius: 15px;
+    }
+
+    #display {
+      width: 100%;
+      height: 60px;
+      font-size: 25px;
+      text-align: right;
+      margin-bottom: 15px;
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+    }
+
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .buttons button {
+      padding: 18px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background: #374151;
+      color: white;
+    }
+
+    .buttons button:hover {
+      background: #2563eb;
+    }
+
+    .clear {
+      background: #dc2626 !important;
+    }
+
+    /* Footer */
+    footer {
+      background: #111827;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+
+    @media (max-width: 700px) {
+      nav {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav a {
+        margin: 5px;
+      }
+
+      .hero h1 {
+        font-size: 40px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <h2>MyWebsite</h2>
+
+    <div>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#login">Login</a>
+      <a href="#contact">Contact</a>
+      <a href="#calculator">Calculator</a>
+    </div>
+  </nav>
+
+  <!-- HOME -->
+  <section class="hero" id="home">
+    <div>
+      <h1>Welcome 👋</h1>
+      <p>My All-in-One HTML Website</p>
+      <a href="#services" class="btn">Explore Now</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Us</h2>
+
+    <div class="card">
+      <h3>Who We Are</h3>
+      <p>
+        We create modern, responsive and user-friendly websites
+        using HTML, CSS and JavaScript.
+      </p>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <h2>Our Services</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>🌐 Web Design</h3>
+        <p>Modern and responsive website designs.</p>
+      </div>
+
+      <div class="card">
+        <h3>💻 Development</h3>
+        <p>Fast and interactive websites.</p>
+      </div>
+
+      <div class="card">
+        <h3>📱 Responsive</h3>
+        <p>Works perfectly on mobile and desktop.</p>
+      </div>
+
+      <div class="card">
+        <h3>🎨 UI Design</h3>
+        <p>Clean and attractive user interfaces.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Project 1</h3>
+        <p>Business Website</p>
+      </div>
+
+      <div class="card">
+        <h3>Project 2</h3>
+        <p>E-Commerce Website</p>
+      </div>
+
+      <div class="card">
+        <h3>Project 3</h3>
+        <p>Portfolio Website</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGIN -->
+  <section id="login">
+    <h2>Login</h2>
+
+    <form class="form" onsubmit="login(event)">
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="password" id="password" placeholder="Password" required>
+
+      <button class="btn" type="submit">Login</button>
+    </form>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+
+    <form class="form" onsubmit="contactForm(event)">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+
+      <button class="btn" type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- CALCULATOR -->
+  <section id="calculator">
+    <h2>Calculator</h2>
+
+    <div class="calculator">
+      <input type="text" id="display" readonly>
+
+      <div class="buttons">
+        <button class="clear" onclick="clearDisplay()">C</button>
+        <button onclick="addValue('(')">(</button>
+        <button onclick="addValue(')')">)</button>
+        <button onclick="addValue('/')">÷</button>
+
+        <button onclick="addValue('7')">7</button>
+        <button onclick="addValue('8')">8</button>
+        <button onclick="addValue('9')">9</button>
+        <button onclick="addValue('*')">×</button>
+
+        <button onclick="addValue('4')">4</button>
+        <button onclick="addValue('5')">5</button>
+        <button onclick="addValue('6')">6</button>
+        <button onclick="addValue('-')">−</button>
+
+        <button onclick="addValue('1')">1</button>
+        <button onclick="addValue('2')">2</button>
+        <button onclick="addValue('3')">3</button>
+        <button onclick="addValue('+')">+</button>
+
+        <button onclick="addValue('0')">0</button>
+        <button onclick="addValue('.')">.</button>
+        <button onclick="backspace()">⌫</button>
+        <button onclick="calculate()">=</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 MyWebsite | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Login
+    function login(event) {
+      event.preventDefault();
+
+      const email = document.getElementById("email").value;
+
+      alert("Welcome, " + email + "!");
+    }
+
+    // Contact form
+    function contactForm(event) {
+      event.preventDefault();
+
+      alert("Your message has been sent successfully!");
+    }
+
+    // Calculator
+    function addValue(value) {
+      document.getElementById("display").value += value;
+    }
+
+    function clearDisplay() {
+      document.getElementById("display").value = "";
+    }
+
+    function backspace() {
+      let display = document.getElementById("display");
+
+      display.value = display.value.slice(0, -1);
+    }
+
+    function calculate() {
+      let display = document.getElementById("display");
+
+      try {
+        display.value = Function(
+          "return " + display.value
+        )();
+      } catch {
+        display.value = "Error";
+      }
+    }
+  </script>
+
+</body>
+</html>
